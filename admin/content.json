@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T14:23:58.397823+00:00",
+  "generatedAt": "2026-11-29T17:13:19.491484+00:00",
   "videos": [
     {
       "id": "DdRJlxMuxNj",
@@ -454,6 +454,11 @@
       "slug": "free-ai-tools-creator-workflow-2026",
       "title": "From Idea to Published: A Complete Free AI Workflow",
       "path": "/assets/articles/free-ai-tools-creator-workflow-2026.html"
+    },
+    {
+      "slug": "free-ai-tools-that-turn-screenshots-into-clean-tutorials-2026",
+      "title": "Free AI Tools That Turn Screenshots Into Clean Tutorials (2026)",
+      "path": "/assets/articles/free-ai-tools-that-turn-screenshots-into-clean-tutorials-2026.html"
     },
     {
       "slug": "free-ai-video-generator-without-watermark-2026",
@@ -913,6 +918,6 @@
   ],
   "counts": {
     "videos": 8,
-    "articles": 167
+    "articles": 168
   }
 }
